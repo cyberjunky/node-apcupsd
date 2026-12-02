@@ -1,7 +1,7 @@
 {
   "name": "node-apcupsd",
   "version": "0.1.0",
-  "author": "Ron Klinkien <ron@cyberjunky.nl>",
+  "author": "cyberjunky <ron@cyberjunky.nl>",
   "dependencies": {
     "mqtt": "*"
   },

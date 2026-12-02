@@ -1,7 +1,7 @@
 /*
 
    App to poll an APC UPS (via apcupsd) and publish interesting values to MQTT.
-   Published under MIT license by Ron Klinkien <ron@cyberjunky.nl>
+   Published under MIT license by cyberjunky <ron@cyberjunky.nl>
    Copyright (C) 2014 The Netherlands
 
 */
